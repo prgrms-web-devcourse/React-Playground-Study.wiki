@@ -1,9 +1,4 @@
 # Home
 
-- home test1
+- [TodoList](https://github.com/prgrms-web-devcourse/React-Playground-Study/wiki/TodoList)
 - home test2
-
-# 회의록
-
-- first
-- second
